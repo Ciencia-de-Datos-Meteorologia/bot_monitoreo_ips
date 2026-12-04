@@ -9,8 +9,8 @@ from collections import defaultdict
 # ===== Configuración =====
 IP_LIST_FILE = "ips.txt"
 STATE_FILE = "/tmp/ip_status.json"
-TELEGRAM_TOKEN = "8502670858:AAG3xR7KfAcJRQKcTmfGAnKpME1coO22weE"
-TELEGRAM_CHAT_ID = "-4822411114"
+TELEGRAM_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
 CHECK_INTERVAL = 15  # segundos
 MIN_STATE_DURATION = 30  # segundos mínimo para considerar el cambio estable
 
